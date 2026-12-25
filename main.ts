@@ -2,7 +2,7 @@
 // Grader contract: print the line, write /output/entry.txt, and mirror
 // any /input/*.in file to a matching /output/*.out.
 import { readdirSync, mkdirSync, writeFileSync } from "node:fs";
-const line = "Smash a salted beef ball thin, sear hard, American cheese, pickles, diced onion, ketchup-mustard on a steamed bun: salty, tangy, melty in every bite.";
+const line = "Smash a salted beef ball thin, sear hard, add American cheese, pickles, diced onion and ketchup-mustard on a steamed bun; wrap 1 minute so it melts together.";
 console.log(line);
 try {
   mkdirSync("/output", { recursive: true });
